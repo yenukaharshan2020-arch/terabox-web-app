@@ -1,0 +1,62 @@
+[
+    {
+        "Id": 1,
+        "Storage": "110.99 GB",
+        "Category": ["Movies", "Hindi"]
+    },
+    {
+        "Id": 2,
+        "Storage": "153.20 GB",
+        "Category": ["Movies", "English"]
+    },
+    {
+        "Id": 3,
+        "Storage": "85.87 GB",
+        "Category": ["Movies", "Telugu"]
+    },
+    {
+        "Id": 4,
+        "Storage": "62.84 GB",
+        "Category": ["Movies", "Tamil"]
+    },
+    {
+        "Id": 5,
+        "Storage": "17.08 GB",
+        "Category": ["Movies", "Malayalam"]
+    },
+    {
+        "Id": 6,
+        "Storage": "5.82 GB",
+        "Category": ["Movies", "Kannada"]
+    },
+    {
+        "Id": 7,
+        "Storage": "2.85 GB",
+        "Category": ["Movies", "Sinhala"]
+    },
+    {
+        "Id": 8,
+        "Storage": "5.55 GB",
+        "Category": ["Movies", "French"]
+    },
+    {
+        "Id": 9,
+        "Storage": "16.42 GB",
+        "Category": ["Movies", "Animation"]
+    },
+    {
+        "Id": 10,
+        "Storage": "144.70 GB",
+        "Category": ["Tv Series", "Series"]
+    },
+    {
+        "Id": 11,
+        "Storage": "17.00 GB + 18.47 GB",
+        "Category": ["Tv Series", "Mini Series"]
+    },
+    {
+        "Id": 12,
+        "Storage": "6.95 GB",
+        "Category": ["Others"]
+    }
+]

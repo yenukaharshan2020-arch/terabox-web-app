@@ -1,0 +1,142 @@
+[
+    {
+        "Id": 1,
+        "Series": "The 100",
+        "No of Seasons": 7,
+        "Total Episodes": 100,
+        "Release": "2014-2020",
+        "Availability": "1, 2, 3, 4",
+        "Category": "Series",
+        "Poster": ""
+    },
+    {
+        "Id": 2,
+        "Series": "Arrow",
+        "No of Seasons": 8,
+        "Total Episodes": 170,
+        "Release": "2012-2020",
+        "Availability": "Completed",
+        "Category": "Series",
+        "Poster": ""
+    },
+    {
+        "Id": 3,
+        "Series": "Teen Wolf",
+        "No of Seasons": 6,
+        "Total Episodes": 100,
+        "Release": "2011-2017",
+        "Availability": "Completed",
+        "Category": "Series",
+        "Poster": ""
+    },
+    {
+        "Id": 4,
+        "Series": "Farzi",
+        "No of Seasons": 1,
+        "Total Episodes": 8,
+        "Release": "2023-Present",
+        "Availability": "Completed",
+        "Category": "Mini Series",
+        "Poster": ""
+    },
+    {
+        "Id": 5,
+        "Series": "Squid Game",
+        "No of Seasons": 3,
+        "Total Episodes": 22,
+        "Release": "2021-2025",
+        "Availability": "1, 3",
+        "Category": "Mini Series",
+        "Poster": ""
+    },
+    {
+        "Id": 6,
+        "Series": "Cobra Kai",
+        "No of Seasons": 6,
+        "Total Episodes": 65,
+        "Release": "2018-2025",
+        "Availability": "Completed",
+        "Category": "Series",
+        "Poster": ""
+    },
+    {
+        "Id": 7,
+        "Series": "Loki",
+        "No of Seasons": 2,
+        "Total Episodes": 12,
+        "Release": "2021-2023",
+        "Availability": "Completed",
+        "Category": "Mini Series",
+        "Poster": ""
+    },
+    {
+        "Id": 8,
+        "Series": "Da Vinci's Demons",
+        "No of Seasons": 3,
+        "Total Episodes": 28,
+        "Release": "2013-2015",
+        "Availability": "Completed",
+        "Category": "Series",
+        "Poster": ""
+    },
+    {
+        "Id": 9,
+        "Series": "Game of Thrones",
+        "No of Seasons": 8,
+        "Total Episodes": 73,
+        "Release": "2011-2019",
+        "Availability": "Completed",
+        "Category": "Series",
+        "Poster": ""
+    },
+    {
+        "Id": 10,
+        "Series": "Cars on the Road",
+        "No of Seasons": 1,
+        "Total Episodes": 9,
+        "Release": "2022",
+        "Availability": "Completed",
+        "Category": "Mini Series",
+        "Poster": ""
+    },
+    {
+        "Id": 11,
+        "Series": "Moon Knight",
+        "No of Seasons": 1,
+        "Total Episodes": 6,
+        "Release": "2022",
+        "Availability": "Completed",
+        "Category": "Mini Series",
+        "Poster": ""
+    },
+    {
+        "Id": 12,
+        "Series": "Oh My Ghost",
+        "No of Seasons": 1,
+        "Total Episodes": 16,
+        "Release": "2015",
+        "Availability": "Completed",
+        "Category": "Mini Series",
+        "Poster": ""
+    },
+    {
+        "Id": 13,
+        "Series": "Ben 10 Ultimate Alien (Sinhala Dub)",
+        "No of Seasons": 3,
+        "Total Episodes": 52,
+        "Release": "2010-2012",
+        "Availability": "Completed",
+        "Category": "Mini Series",
+        "Poster": ""
+    },
+    {
+        "Id": 14,
+        "Series": "Sujatha Diyani (Sinhala Dub)",
+        "No of Seasons": 1,
+        "Total Episodes": 54,
+        "Release": "2003-2004",
+        "Availability": "Completed",
+        "Category": "Mini Series",
+        "Poster": ""
+    }
+]
