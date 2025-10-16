@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TeraBox Database</title>
+    <link rel="stylesheet" href="Styles.css">
+</head>
+<body>
+    <div style="text-align: right; padding: 10px;">
+        <button id="logout" class="logout-btn" style="border-radius: 5px; padding: 5px 10px;">Logout</button>
+    </div>
+    <h2>TeraBox Store</h2>
+    <div style="margin-bottom: 10px;">
+        <input type="text" id="searchBar" placeholder="Search movies or series...">
+        <br>
+        <div style="width: 100%; text-align: center; font-size: 12px; margin-top: 5px;">
+            <span id="searchCountMovies" style="display: none;"></span>
+            <span id="searchCountSeries" style="display: none;"></span>
+        </div>
+    </div>
+
+    <h3 style="margin-bottom: 10px;">Storage Usage</h3>
+    <div id="storageBar" style="margin: 10px;">
+        <div id="storageBarContainer" style="width: 100%; height: 30px; background-color: #e0e0e0; border-radius: 5px; overflow: hidden; position: relative;">
+            <div id="moviesBar" style="height: 100%; float: left;"></div>
+            <div id="seriesBar" style="height: 100%; float: left;"></div>
+            <div id="othersBar" style="height: 100%; float: left;"></div>
+            <div id="freeBar" style="height: 100%; float: left;"></div>
+        </div>
+        <div id="storageLabels" style="margin-top: 5px; font-size: 12px; text-align: center;">
+            <span style="color: #4a90e2;" id="moviesLabel"></span> |
+            <span style="color: #2ecc71;" id="seriesLabel"></span> |
+            <span style="color: #e74c3c;" id="othersLabel"></span> |
+            <span style="color: #95a5a6;" id="freeLabel"></span><br>
+            <span id="totalStorageLabel"></span>
+        </div>
+    </div>
+
+    <h3>Tv Series</h3>
+    <div class="container">
+        <div class="column">
+            <h4>Series</h4>
+            <table class="series" cellpadding="5" cellspacing="3" width="100%">
+                <tr>
+                    <th>Series</th>
+                    <th>Seasons</th>
+                    <th>Episodes</th>
+                    <th>Release</th>
+                    <th>Availability</th>
+                </tr>
+            </table>
+        </div>
+        <div class="column">
+            <h4>Mini Series</h4>
+            <table class="mini-series" cellpadding="5" cellspacing="3" width="100%">
+                <tr>
+                    <th>Series</th>
+                    <th>Seasons</th>
+                    <th>Episodes</th>
+                    <th>Release</th>
+                    <th>Availability</th>
+                </tr>
+            </table>
+        </div>
+    </div>
+
+
+    <h3 id="totalmoviescount"></h3>
+    <table class="movies" cellpadding="5" cellspacing="3" width="100%">
+        <tr>
+            <th></th>
+            <th>Animation</th>
+            <th>English</th>
+            <th>French</th>
+            <th>Hindi</th>
+            <th>Kannada</th>
+            <th>Malayalam</th>
+            <th>Sinhala</th>
+            <th>Tamil</th>
+            <th>Telugu</th>
+        </tr>
+        <tr>
+            <th>Total</th>
+            <th class="ta-head"></th>
+            <th class="ta-head"></th>
+            <th class="ta-head"></th>
+            <th class="ta-head"></th>
+            <th class="ta-head"></th>
+            <th class="ta-head"></th>
+            <th class="ta-head"></th>
+            <th class="ta-head"></th>
+            <th class="ta-head"></th>
+        </tr>
+        <tr><th colspan="10"></th></tr>
+    </table>
+    <div id="moviePopup" class="popup" style="display: none;"></div>
+
+    <script src="Script.js"></script>
+</body>
+</html>

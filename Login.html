@@ -1,0 +1,66 @@
+<!-- login.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - TeraBox Store</title>
+    <link rel="stylesheet" href="Styles.css">
+    <style>
+        body {
+            font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+            background-color: #f4f4f4;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        h2 {
+            text-align: center;
+            color: #4a90e2;
+            margin-bottom: 30px;
+            font-size: 28px;
+        }
+    </style>
+</head>
+<body>
+    <h2>Login</h2>
+    <form id="loginForm" style="max-width: 300px; margin: 0 auto;">
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" required style="width: 100%; padding: 8px;"><br>
+        <label for="password">Password:</label><br>
+        <input type="password" id="password" required style="width: 100%; padding: 8px;"><br>
+        <button type="submit" class="download-btn" style="width: 100%;">Login</button>
+    </form>
+
+    <script>
+        document.getElementById('loginForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const email = document.getElementById('email').value;
+            const password = document.getElementById('password').value;
+            fetch('database/users.json')
+                .then(res => res.json())
+                .then(users => {
+                    const user = users.find(u => u.email === email && u.password === password);
+                    if (user) {
+                        // Simple session simulation using localStorage
+                        localStorage.setItem('userRole', user.role);
+                        if (user.role === 'administrator') {
+                            window.location.href = 'index.html';
+                        } else if (user.role === 'user') {
+                            window.location.href = 'mobile/index.html';
+                        } else {
+                            alert('Invalid role');
+                        }
+                    } else {
+                        alert('Invalid credentials');
+                    }
+                })
+                .catch(err => console.error('Error fetching users:', err));
+        });
+    </script>
+</body>
+</html>

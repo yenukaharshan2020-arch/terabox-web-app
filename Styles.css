@@ -1,0 +1,255 @@
+body {
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+table, th, td {
+    border-radius: 5px;
+    border: 2px solid lightgray;
+}
+
+th {
+    background-color: lightgray;
+    font-size: 14px;
+}
+
+td {
+    text-align: left;
+    vertical-align: top;
+    font-size: 11px;
+}
+
+.ta-head {
+    background-color: white;
+    font-size: 12px;
+}
+
+h2 {
+    text-align: center;
+    color: #4a90e2;
+    margin-top: 20px;
+    margin-bottom: 10px;
+    font-size: 28px;
+}
+
+#searchBar {
+    padding: 8px 12px;
+    width: 280px;
+    font-size: 14px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    border: 2px solid lightgray;
+    border-radius: 5px;
+    outline: none;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+    margin: 10px auto;
+    display: block;
+}
+
+#searchBar:focus {
+    border-color: #4a90e2;
+    box-shadow: 0 0 5px rgba(74, 144, 226, 0.5);
+}
+
+#searchBar::placeholder {
+    color: #999;
+    opacity: 1;
+}
+
+#searchCountMovies, #searchCountSeries {
+    font-size: 14px;
+    color: #95a5a6;
+    margin-top: 5px;
+    display: block;
+    text-align: center;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.popup {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    background-color: white;
+    border: 2px solid lightgray;
+    border-radius: 5px;
+    padding: 10px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+    z-index: 1000;
+    max-width: 300px;
+    text-align: center;
+    transform: translateX(100%);
+    transition: transform 0.3s ease-in-out;
+}
+
+.popup.slide-in {
+    transform: translateX(0);
+}
+
+.popup.slide-out {
+    transform: translateX(100%);
+}
+
+.popup h3 {
+    margin: 0 0 10px;
+    font-size: 16px;
+    color: #333;
+}
+
+.popup img {
+    max-width: 200px;
+    height: auto;
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+
+.popup p {
+    margin: 0 0 10px;
+    font-size: 14px;
+    color: #333;
+}
+
+.download-btn {
+    display: inline-block;
+    padding: 8px 16px;
+    background-color: #4a90e2;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 14px;
+    transition: background-color 0.3s ease;
+}
+
+.download-btn:hover {
+    background-color: #357abd;
+}
+
+.logout-btn {
+    background: #ff4d4d;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 5px 10px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.logout-btn:hover {
+    background-color: #cc0000;
+}
+
+.movie-title.highlighted, .series-title.highlighted {
+    color: red !important;
+    font-size: 14px !important;
+}
+
+h3 {
+    text-align: left;
+    margin-left: 10px;
+    color: #4a90e2;
+    margin-top: 20px;
+    margin-bottom: 8px;
+}
+
+h4 {
+    text-align: left;
+    margin-left: 10px;
+    color: #333;
+    margin-top: 15px;
+    margin-bottom: 5px;
+}
+
+.container {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.column {
+    flex: 1;
+}
+
+#moviesBar {
+    background-color: #4a90e2; /* Blue for Movies */
+}
+
+#seriesBar {
+    background-color: #2ecc71; /* Green for Series */
+}
+
+#othersBar {
+    background-color: #e74c3c; /* Red for Others */
+}
+
+#freeBar {
+    background-color: #95a5a6; /* Gray for Free Storage */
+}
+
+#storageBarContainer {
+    display: flex;
+}
+
+#storageLabels span {
+    margin: 5px 5px;
+    color: #333;
+    font-size: 12px;
+    font-weight: bold;
+    display: inline-block;
+    text-align: center;
+}
+
+/* Login Form Design */
+form#loginForm {
+            max-width: 300px;
+            width: 100%;
+            background-color: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+        }
+
+        label {
+            font-size: 14px;
+            color: #333;
+            margin-top: 15px;
+            margin-bottom: -5px;
+            display: block;
+            font-weight: bold;
+            margin-left: 5px;
+        }
+
+        input[type="email"],
+        input[type="password"] {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 10px;
+            border: 2px solid lightgray;
+            border-radius: 8px;
+            outline: none;
+            font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+            font-size: 14px;
+            box-sizing: border-box;
+            transition: border-color 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        input[type="email"]:focus,
+        input[type="password"]:focus {
+            border-color: #4a90e2;
+            box-shadow: 0 0 5px rgba(74, 144, 226, 0.5);
+        }
+
+        button.download-btn {
+            width: 100%;
+            padding: 10px;
+            margin-top: 20px;
+            background-color: #4a90e2;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 14px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        button.download-btn:hover {
+            background-color: #357abd;
+        }
