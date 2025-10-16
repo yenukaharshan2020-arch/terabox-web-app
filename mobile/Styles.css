@@ -1,0 +1,161 @@
+/* mobile/styles.css */
+/* Copied and adapted from root/Styles.css for mobile-friendliness */
+
+body {
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    padding: 10px;
+}
+
+h2 {
+    text-align: center;
+    color: #4a90e2;
+    margin-top: 20px;
+    margin-bottom: 10px;
+    font-size: 24px;
+}
+
+h3 {
+    text-align: left;
+    color: #4a90e2;
+    margin-top: 20px;
+    margin-bottom: 8px;
+    font-size: 18px;
+}
+
+#searchBar {
+    padding: 8px 12px;
+    width: 100%;
+    font-size: 14px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    border: 2px solid lightgray;
+    border-radius: 5px;
+    outline: none;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+    margin: 10px auto;
+    display: block;
+    box-sizing: border-box;
+}
+
+#searchBar:focus {
+    border-color: #4a90e2;
+    box-shadow: 0 0 5px rgba(74, 144, 226, 0.5);
+}
+
+#searchBar::placeholder {
+    color: #999;
+    opacity: 1;
+}
+
+#searchCount {
+    font-size: 14px;
+    color: #95a5a6;
+    margin-top: 5px;
+    display: block;
+    text-align: center;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+#moviesBar {
+    background-color: #4a90e2; /* Blue for Movies */
+}
+
+#seriesBar {
+    background-color: #2ecc71; /* Green for Series */
+}
+
+#othersBar {
+    background-color: #e74c3c; /* Red for Others */
+}
+
+#freeBar {
+    background-color: #95a5a6; /* Gray for Free Storage */
+}
+
+#storageBarContainer {
+    display: flex;
+}
+
+#storageLabels span {
+    margin: 5px 5px;
+    color: #333;
+    font-size: 12px;
+    font-weight: bold;
+    display: inline-block;
+    text-align: center;
+}
+
+/* Card styles for mobile */
+.results {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    gap: 10px;
+}
+
+.card {
+    border: 2px solid lightgray;
+    border-radius: 5px;
+    padding: 10px;
+    width: calc(50% - 20px); /* Two cards per row on small screens */
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    background-color: white;
+    box-sizing: border-box;
+}
+
+.card img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+
+.card h3 {
+    font-size: 16px;
+    margin: 5px 0;
+    color: #333;
+}
+
+.card p {
+    font-size: 12px;
+    margin: 3px 0;
+    color: #666;
+}
+
+@media (max-width: 600px) {
+    .card {
+        width: 100%; /* One card per row on very small screens */
+    }
+}
+
+/* Reuse some popup styles for buttons if needed */
+.download-btn {
+    display: inline-block;
+    padding: 8px 16px;
+    background-color: #4a90e2;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 14px;
+    transition: background-color 0.3s ease;
+}
+
+.download-btn:hover {
+    background-color: #357abd;
+}
+
+.close-btn {
+    background: #ff4d4d;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 5px 10px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.close-btn:hover {
+    background-color: #cc0000;
+}
